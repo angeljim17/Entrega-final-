@@ -1,4 +1,4 @@
-# Actividad final — Comparación semántica de textos
+# Evidencia 3 — Comparación semántica de textos
 
 Herramienta para medir la similitud entre poemas, canciones tradicionales, recetas y notas breves.
 
@@ -31,14 +31,6 @@ Desde esta carpeta:
 py -3 -m streamlit run app.py
 ```
 
-## Reporte con la corrida
-
-```powershell
-py -3 scripts\generar_reporte.py
-```
-
-Escribe `docs/REPORTE_comparacion_textos.pdf` y las figuras en `docs/figuras/`.
-
 ## Pruebas de la segmentación
 
 ```powershell
@@ -53,6 +45,5 @@ src/corpus.py           carga y corte en frases
 src/embeddings.py       modelo y caché
 src/similarity.py       coseno y vecinos
 corpus/coleccion.py     textos
-scripts/generar_reporte.py
 docs/                   PDF y figuras
 ```
