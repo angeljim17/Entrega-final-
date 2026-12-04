@@ -1,7 +1,7 @@
 """Colección curada para la herramienta de similitud.
 
-Los poemas y las canciones tradicionales son de dominio público o folklore.
-Las recetas y las notas están redactadas para esta evidencia.
+La colección combina poemas de dominio público, canciones de tradición oral y
+recetas y notas redactadas para esta evidencia.
 """
 
 TEXTOS = [
@@ -172,5 +172,161 @@ TEXTOS = [
         "autor": "Texto de muestra",
         "tipo": "nota",
         "texto": """Un grupo de estudiantes midió el tiempo de viaje en una red de metro. Modelaron cada estación con una línea distinta como un nodo diferente. Un transbordo se representó como una arista de cuatro minutos. El camino más corto se calculó con el algoritmo de Dijkstra porque los tiempos no son negativos. El reporte separa el tiempo a bordo del tiempo caminado entre andenes.""",
+    },
+    {
+        "id": "garcilaso_soneto_23",
+        "titulo": "Soneto XXIII. En tanto que de rosa y azucena",
+        "autor": "Garcilaso de la Vega (1501-1536)",
+        "tipo": "poema",
+        "texto": """En tanto que de rosa y azucena
+se muestra la color en vuestro gesto,
+y que vuestro mirar ardiente, honesto,
+enciende al corazón y lo refrena;
+y en tanto que el cabello, que en la vena
+del oro se escogió, con vuelo presto
+por el hermoso cuello blanco, enhiesto,
+el viento mueve, esparce y desordena:
+coged de vuestra alegre primavera
+el dulce fruto, antes que el tiempo airado
+cubra de nieve la hermosa cumbre.
+Marchitará la rosa el viento helado,
+todo lo mudará la edad ligera
+por no hacer mudanza en su costumbre.""",
+    },
+    {
+        "id": "sorjuana_engano_colorido",
+        "titulo": "Este que ves, engaño colorido",
+        "autor": "Sor Juana Inés de la Cruz (1648-1695)",
+        "tipo": "poema",
+        "texto": """Este que ves, engaño colorido,
+que del arte ostentando los primores,
+con falsos silogismos de colores
+es cauteloso engaño del sentido;
+éste, en quien la lisonja ha pretendido
+excusar de los años los horrores,
+y venciendo del tiempo los rigores
+triunfar de la vejez y del olvido,
+es un vano artificio del cuidado,
+es una flor al viento delicada,
+es un resguardo inútil para el hado:
+es una necia diligencia errada,
+es un afán caduco y, bien mirado,
+es cadáver, es polvo, es sombra, es nada.""",
+    },
+    {
+        "id": "quevedo_una_nariz",
+        "titulo": "A una nariz",
+        "autor": "Francisco de Quevedo (1580-1645)",
+        "tipo": "poema",
+        "texto": """Érase un hombre a una nariz pegado,
+érase una nariz superlativa,
+érase una alquitara medio viva,
+érase un peje espada mal barbado;
+era un reloj de sol mal encarado,
+érase un elefante boca arriba,
+érase una nariz sayón y escriba,
+un Ovidio Nasón mal narigado.
+Érase el espolón de una galera,
+érase una pirámide de Egipto,
+las doce Tribus de narices era;
+érase un naricísimo infinito,
+muchísimo nariz, nariz tan fiera
+que en la cara de Anás fuera delito.""",
+    },
+    {
+        "id": "cancion_arroz_con_leche",
+        "titulo": "Arroz con leche",
+        "autor": "Canción infantil anónima de tradición oral hispánica",
+        "tipo": "canción",
+        "texto": """Arroz con leche,
+me quiero casar
+con una señorita
+de San Nicolás.
+Que sepa coser,
+que sepa bordar,
+que sepa abrir la puerta
+para ir a jugar.
+Con ésta sí,
+con ésta no,
+con esta señorita
+me caso yo.""",
+    },
+    {
+        "id": "cancion_vibora_mar",
+        "titulo": "A la víbora de la mar",
+        "autor": "Canción infantil mexicana anónima de tradición oral",
+        "tipo": "canción",
+        "texto": """A la víbora, víbora de la mar,
+de la mar, por aquí pueden pasar.
+Los de adelante corren mucho,
+y los de atrás se quedarán,
+tras, tras, tras, tras.
+
+Una mexicana que fruta vendía,
+ciruela, chabacano, melón o sandía.
+Verbena, verbena, jardín de matatena.
+Campanita de oro, déjame pasar
+con todos mis hijos menos el de atrás,
+tras, tras, tras, tras.""",
+    },
+    {
+        "id": "cancion_aserrin_aserran",
+        "titulo": "Aserrín, aserrán",
+        "autor": "Canción infantil anónima de tradición oral hispánica",
+        "tipo": "canción",
+        "texto": """Aserrín, aserrán,
+los maderos de San Juan,
+piden pan, no les dan;
+piden queso, les dan hueso,
+y les cortan el pescuezo.""",
+    },
+    {
+        "id": "receta_calabacitas_elote",
+        "titulo": "Calabacitas con elote y epazote",
+        "autor": "Receta original",
+        "tipo": "receta",
+        "texto": """Corta en cubos tres calabacitas y desgrana una mazorca de elote. Sofríe media cebolla picada en una cucharada de aceite; añade el elote y cocina cinco minutos con un chorrito de agua. Incorpora las calabacitas, una ramita de epazote y sal. Tapa y cocina hasta que estén tiernas, pero aún firmes. Sirve como guarnición o relleno de tortillas.""",
+    },
+    {
+        "id": "receta_sopa_lentejas",
+        "titulo": "Sopa casera de lentejas",
+        "autor": "Receta original",
+        "tipo": "receta",
+        "texto": """Enjuaga una taza de lentejas y ponlas en una olla con cinco tazas de agua, un trozo de cebolla y una hoja de laurel. Cuando hiervan, baja el fuego y cocina hasta que empiecen a suavizarse. Agrega una zanahoria en cubos y un jitomate picado; sazona con sal y termina la cocción. Retira el laurel y sirve con unas gotas de limón.""",
+    },
+    {
+        "id": "receta_tostadas_hongos",
+        "titulo": "Tostadas de hongos al comal",
+        "autor": "Receta original",
+        "tipo": "receta",
+        "texto": """Limpia y rebana dos tazas de hongos. Saltéalos con ajo picado y una cucharadita de aceite hasta que suelten su jugo; agrega sal y una pizca de orégano. Calienta tortillas en el comal hasta que queden tostadas y úntalas con frijoles refritos. Reparte los hongos encima y acompaña con lechuga, salsa y unas gotas de limón.""",
+    },
+    {
+        "id": "nota_azotea",
+        "titulo": "Nota: cuidar un huerto en la azotea",
+        "autor": "Texto original",
+        "tipo": "nota",
+        "texto": """Un huerto pequeño puede prosperar en recipientes siempre que tengan orificios para drenar el exceso de agua. Antes de sembrar, conviene observar cuántas horas de sol recibe cada rincón y elegir plantas adecuadas para esa luz. Regar por la mañana reduce la evaporación en días calurosos. Las hojas secas pueden convertirse en composta si se mantienen aireadas y sin residuos grasos.""",
+    },
+    {
+        "id": "nota_biblioteca",
+        "titulo": "Nota: intercambio de libros del barrio",
+        "autor": "Texto original",
+        "tipo": "nota",
+        "texto": """En la plaza del barrio, una mesa de intercambio invita a dejar un libro y llevarse otro. Las personas organizadoras separan los ejemplares por tema y anotan cuáles necesitan reparación. No hace falta que cada visitante entregue un título para participar; la prioridad es que los libros circulen y encuentren nuevos lectores. Al cierre, el grupo guarda la mesa y comparte una lista de recomendaciones.""",
+    },
+    {
+        "id": "nota_cielo",
+        "titulo": "Nota: observar el cielo nocturno",
+        "autor": "Texto original",
+        "tipo": "nota",
+        "texto": """Para reconocer algunas constelaciones no se necesita un telescopio: basta buscar un lugar oscuro y dejar que los ojos se acostumbren unos minutos. Un mapa celeste ayuda a ubicar estrellas brillantes, aunque su posición cambia con la hora y la estación. Conviene evitar luces intensas y consultar el pronóstico antes de salir. La observación paciente también permite notar nubes y cambios del clima.""",
+    },
+    {
+        "id": "nota_bici",
+        "titulo": "Nota: revisar la bicicleta antes de salir",
+        "autor": "Texto original",
+        "tipo": "nota",
+        "texto": """Antes de un recorrido, una revisión breve puede prevenir contratiempos: comprueba que las llantas tengan presión suficiente, que los frenos respondan y que la cadena esté limpia. Ajusta el asiento para pedalear con comodidad y lleva luces si regresarás al anochecer. En trayectos nuevos, consulta una ruta tranquila y avisa a alguien cuál será tu destino.""",
     },
 ]

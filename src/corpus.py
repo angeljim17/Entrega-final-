@@ -24,7 +24,7 @@ def por_id(doc_id: str) -> dict:
 
 
 def tipos() -> list[str]:
-    """Lista los tipos presentes, en orden de aparición."""
+    """Lista los tipos presentes, en orden de aparición.""" 
     vistos: list[str] = []
     for doc in TEXTOS:
         if doc["tipo"] not in vistos:
